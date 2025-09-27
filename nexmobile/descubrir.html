@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descubre</title>
+</head>
+<body>
+    <div class="discovery-page h-100 d-flex flex-column">
+    <!-- Page Header -->
+    <div class="text-center py-4">
+        <h2 class="h5 mb-2">Find Your Perfect Getaway</h2>
+        <p class="text-muted small">Swipe right to like, left to pass</p>
+    </div>
+
+    <!-- Cards Container -->
+    <div class="cards-container flex-grow-1 position-relative mb-4">
+        <div class="card-stack" id="cardStack">
+            <!-- Cards will be dynamically inserted here -->
+        </div>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="d-flex justify-content-center gap-3 mb-4">
+        <button class="btn btn-outline-danger rounded-circle p-3" onclick="handlePass()">
+            <i class="fas fa-times fa-lg"></i>
+        </button>
+        <button class="btn btn-outline-primary rounded-circle p-3" onclick="handleSelect()">
+            <i class="fas fa-info-circle fa-lg"></i>
+        </button>
+        <button class="btn btn-primary rounded-circle p-3" onclick="handleLike()">
+            <i class="fas fa-heart fa-lg"></i>
+        </button>
+    </div>
+
+    <!-- Stats -->
+    <div class="row text-center mb-3">
+        <div class="col-4">
+            <div class="stat-number text-success h4 mb-0" id="likedCount">0</div>
+            <small class="text-muted">Liked</small>
+        </div>
+        <div class="col-4">
+            <div class="stat-number text-danger h4 mb-0" id="passedCount">0</div>
+            <small class="text-muted">Passed</small>
+        </div>
+        <div class="col-4">
+            <div class="stat-number text-primary h4 mb-0" id="totalCount">6</div>
+            <small class="text-muted">Total</small>
+        </div>
+    </div>
+
+    <!-- Swipe Indicators -->
+    <div class="swipe-indicator like position-absolute" id="likeIndicator">
+        <i class="fas fa-heart me-2"></i>LIKE
+    </div>
+    <div class="swipe-indicator pass position-absolute" id="passIndicator">
+        <i class="fas fa-times me-2"></i>PASS
+    </div>
+</div>
+</body>
+</html>

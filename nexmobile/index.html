@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard-Home</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header bg-primary text-white">
+            <div class="container-fluid">
+                <div class="d-flex justify-content-between align-items-center py-3">
+                    <div>
+                        <h1 class="h4 mb-1">Discover El Salvador</h1>
+                        <small class="opacity-75">Find your perfect getaway</small>
+                    </div>
+                    <div class="d-flex gap-2">
+                        <span class="badge bg-light text-primary">San Salvador</span>
+                        <span class="badge bg-light text-primary">La Libertad</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content flex-grow-1">
+            <div id="content-area" class="h-100">
+                <!-- Content will be loaded here -->
+            </div>
+        </main>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav bg-white border-top">
+            <div class="container-fluid">
+                <div class="row text-center">
+                    <div class="col-3">
+                        <button class="nav-btn btn btn-link w-100 py-3 active" data-page="descubrir">
+                            <i class="fas fa-heart d-block mb-1"></i>
+                            <small>Descubrir</small>
+                        </button>
+                    </div>
+                    <div class="col-3">
+                        <button class="nav-btn btn btn-link w-100 py-3" data-page="mapa">
+                            <i class="fas fa-map d-block mb-1"></i>
+                            <small>Mapa</small>
+                        </button>
+                    </div>
+                    <div class="col-3">
+                        <button class="nav-btn btn btn-link w-100 py-3" data-page="Itinerario">
+                            <i class="fas fa-book d-block mb-1"></i>
+                            <small>Itinerario</small>
+                        </button>
+                    </div>
+                    <div class="col-3">
+                        <button class="nav-btn btn btn-link w-100 py-3" data-page="Perfil">
+                            <i class="fas fa-user d-block mb-1"></i>
+                            <small>Perfil</small>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

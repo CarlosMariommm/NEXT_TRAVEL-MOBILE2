@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa</title>
+</head>
+<body>
+    <div class="map-page h-100 d-flex flex-column">
+    <!-- Page Header -->
+    <div class="text-center py-4">
+        <h2 class="h5 mb-3">Explore Nearby</h2>
+        <div class="d-flex justify-content-center">
+            <span class="badge bg-success">
+                <i class="fas fa-map-marker-alt me-1"></i>
+                El Salvador
+            </span>
+        </div>
+    </div>
+
+    <!-- Map Filters -->
+    <div class="px-3 mb-3">
+        <div class="d-flex gap-2 overflow-auto">
+            <button class="btn btn-sm btn-primary filter-btn active">
+                <i class="fas fa-globe me-1"></i>All
+            </button>
+            <button class="btn btn-sm btn-outline-primary filter-btn">
+                <i class="fas fa-umbrella-beach me-1"></i>Beach
+            </button>
+            <button class="btn btn-sm btn-outline-primary filter-btn">
+                <i class="fas fa-mountain me-1"></i>Mountain
+            </button>
+            <button class="btn btn-sm btn-outline-primary filter-btn">
+                <i class="fas fa-city me-1"></i>City
+            </button>
+        </div>
+    </div>
+
+    <!-- Map Container -->
+    <div class="map-container flex-grow-1 position-relative mx-3 mb-4">
+        <div class="map-placeholder bg-light rounded-3 h-100 position-relative">
+            <div class="map-markers" id="mapMarkers">
+                <!-- Markers will be added here -->
+            </div>
+        </div>
+
+        <!-- Place Info Popup -->
+        <div class="place-card-popup card position-absolute bottom-0 start-0 end-0 m-3" id="placePopup" style="display: none;">
+            <div class="card-body">
+                <div class="d-flex gap-3 mb-3">
+                    <img id="popupImage" src="" alt="" class="rounded" style="width: 80px; height: 80px; object-fit: cover;">
+                    <div class="flex-grow-1">
+                        <h5 id="popupName" class="card-title mb-1"></h5>
+                        <div class="d-flex align-items-center gap-2 mb-2">
+                            <i class="fas fa-star text-warning"></i>
+                            <span id="popupRating" class="fw-bold"></span>
+                            <span id="popupReviews" class="text-muted small"></span>
+                        </div>
+                        <p id="popupDescription" class="card-text small text-muted mb-0"></p>
+                    </div>
+                </div>
+                <button class="btn btn-primary w-100">
+                    <i class="fas fa-compass me-2"></i>Discover now
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva</title>
+</head>
+<body>
+    <div class="reservation-page h-100 d-flex flex-column">
+    <!-- Back Button -->
+    <div class="d-flex align-items-center py-3 px-3">
+        <button class="btn btn-outline-secondary btn-sm me-3" onclick="goBackToDiscovery()">
+            <i class="fas fa-arrow-left"></i>
+        </button>
+        <h2 class="h5 mb-0">Place Details</h2>
+    </div>
+
+    <!-- Place Details Content -->
+    <div class="reservation-content flex-grow-1 overflow-auto">
+        <div id="placeDetailsContainer">
+            <!-- Place details will be loaded here -->
+        </div>
+    </div>
+</div>
+
+<!-- Place Details Template -->
+<div id="placeDetailsTemplate" style="display: none;">
+    <div class="place-details">
+        <!-- Image Gallery -->
+        <div class="position-relative mb-4">
+            <img id="detailImage" src="" alt="" class="w-100" style="height: 300px; object-fit: cover;">
+            <div class="position-absolute top-0 end-0 p-3">
+                <span id="imageCounter" class="badge bg-dark">1 of 2</span>
+            </div>
+            <div class="position-absolute bottom-0 start-0 end-0 p-4 text-white" 
+                 style="background: linear-gradient(transparent, rgba(0,0,0,0.7));">
+                <h3 id="detailName" class="mb-2"></h3>
+                <p class="mb-2">
+                    <i class="fas fa-map-marker-alt me-2"></i>
+                    <span id="detailLocation"></span>
+                </p>
+                <div class="d-flex align-items-center">
+                    <i class="fas fa-star text-warning me-1"></i>
+                    <span id="detailRating" class="fw-bold me-2"></span>
+                    <span id="detailReviews" class="opacity-75"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Description -->
+        <div class="px-4 mb-4">
+            <h5 class="mb-3">
+                <i class="fas fa-info-circle text-primary me-2"></i>
+                About This Place
+            </h5>
+            <p id="detailDescription" class="text-muted"></p>
+        </div>
+
+        <!-- Facilities -->
+        <div class="px-4 mb-4">
+            <h5 class="mb-3">
+                <i class="fas fa-home text-primary me-2"></i>
+                Property Facilities
+            </h5>
+            <div id="facilitiesGrid" class="row g-3">
+                <!-- Facilities will be populated here -->
+            </div>
+        </div>
+
+        <!-- Pricing -->
+        <div class="px-4 mb-4">
+            <div class="card border-0 bg-light">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <small class="text-muted">Rental Price</small>
+                            <div class="h4 text-primary mb-0">
+                                $<span id="detailPrice"></span>
+                                <small class="text-muted h6">/ Night</small>
+                            </div>
+                        </div>
+                        <div>
+                            <span id="detailCategory" class="badge bg-primary"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Calendar Section -->
+        <div class="px-4 mb-4">
+            <h5 class="mb-3">
+                <i class="fas fa-calendar text-primary me-2"></i>
+                Select Dates
+            </h5>
+            <div class="row g-3 mb-3">
+                <div class="col-6">
+                    <label class="form-label small text-muted">Check-in</label>
+                    <input type="date" class="form-control" id="checkinDate">
+                </div>
+                <div class="col-6">
+                    <label class="form-label small text-muted">Check-out</label>
+                    <input type="date" class="form-control" id="checkoutDate">
+                </div>
+            </div>
+            <div class="mb-3">
+                <label class="form-label small text-muted">Guests</label>
+                <select class="form-select" id="guestCount">
+                    <option value="1">1 Guest</option>
+                    <option value="2">2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="5">5+ Guests</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Personal Information -->
+        <div class="px-4 mb-4">
+            <h5 class="mb-3">
+                <i class="fas fa-user text-primary me-2"></i>
+                Your Information
+            </h5>
+            <div class="mb-3">
+                <label class="form-label small text-muted">Full Name</label>
+                <input type="text" class="form-control" placeholder="Brooklyn Simmons" value="Brooklyn Simmons">
+            </div>
+            <div class="mb-3">
+                <label class="form-label small text-muted">Email</label>
+                <input type="email" class="form-control" placeholder="brooklyn@example.com">
+            </div>
+            <div class="mb-3">
+                <label class="form-label small text-muted">Phone</label>
+                <input type="tel" class="form-control" placeholder="+503 1234-5678">
+            </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="px-4 pb-4">
+            <div class="d-grid gap-2">
+                <button class="btn btn-primary btn-lg" onclick="makeReservation()">
+                    <i class="fas fa-calendar-check me-2"></i>
+                    Make Reservation
+                </button>
+                <button class="btn btn-outline-danger" onclick="goBackToDiscovery()">
+                    <i class="fas fa-times me-2"></i>
+                    Cancel
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
